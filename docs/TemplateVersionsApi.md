@@ -96,7 +96,7 @@ void (empty response body)
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_template_version**
-> InlineObject18 get_template_version(template_id, template_version)
+> InlineObject18 get_template_version(template_id, template_version, images=images)
 
 Get template version
 
@@ -135,10 +135,11 @@ with pdf_generator_api_client.ApiClient(configuration) as api_client:
     api_instance = pdf_generator_api_client.TemplateVersionsApi(api_client)
     template_id = 19375 # int | Template unique identifier
     template_version = 56 # int | Unique ID of the template version.
+    images = include # str | `omit` replaces every file embedded in the definition with a short marker naming its type and size, such as `[omitted: image/png, 48 KB]`: an image given as a data URI (a component's `value`, a page's `backgroundImage`, an entry of `resources`) and the `backgroundPdf`. The rest of the definition is unchanged. A definition that still carries a marker cannot be saved: read the template with its images to change it, or change it with the template builder. `include`, the default, returns the definition whole.  (optional) (default to include)
 
     try:
         # Get template version
-        api_response = api_instance.get_template_version(template_id, template_version)
+        api_response = api_instance.get_template_version(template_id, template_version, images=images)
         print("The response of TemplateVersionsApi->get_template_version:\n")
         pprint(api_response)
     except Exception as e:
@@ -154,6 +155,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **template_id** | **int**| Template unique identifier | 
  **template_version** | **int**| Unique ID of the template version. | 
+ **images** | **str**| &#x60;omit&#x60; replaces every file embedded in the definition with a short marker naming its type and size, such as &#x60;[omitted: image/png, 48 KB]&#x60;: an image given as a data URI (a component&#39;s &#x60;value&#x60;, a page&#39;s &#x60;backgroundImage&#x60;, an entry of &#x60;resources&#x60;) and the &#x60;backgroundPdf&#x60;. The rest of the definition is unchanged. A definition that still carries a marker cannot be saved: read the template with its images to change it, or change it with the template builder. &#x60;include&#x60;, the default, returns the definition whole.  | [optional] [default to include]
 
 ### Return type
 

@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**content_base64** | **str** | Base64 image string | 
+**content_base64** | **str** | A PNG, JPEG, WebP or AVIF image as a base64 string | 
 **position** | [**WatermarkPosition**](WatermarkPosition.md) |  | [optional] [default to WatermarkPosition.CENTER]
 **rotation** | **int** | Watermark rotation | [optional] [default to 0]
 **scale** | **float** | Watermark image scale | [optional] [default to 1]

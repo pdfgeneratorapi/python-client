@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**content_url** | **str** | URL to an image | 
+**content_url** | **str** | URL to a PNG, JPEG, WebP or AVIF image | 
 **position** | [**WatermarkPosition**](WatermarkPosition.md) |  | [optional] [default to WatermarkPosition.CENTER]
 **rotation** | **int** | Watermark rotation | [optional] [default to 0]
 **scale** | **float** | Watermark image scale | [optional] [default to 1]

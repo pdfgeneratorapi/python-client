@@ -74,6 +74,7 @@ docs/GetFonts200Response.md
 docs/GetFormSchema200Response.md
 docs/GetStatus200Response.md
 docs/GetTemplateLibrary200Response.md
+docs/GetTemplateLibraryItems200Response.md
 docs/GetTemplateSchema200Response.md
 docs/ImportFormBase64.md
 docs/ImportFormRequest.md
@@ -122,6 +123,11 @@ docs/KeyFieldParam.md
 docs/MakeAccessibleBase64.md
 docs/MakeAccessibleRequest.md
 docs/MakeAccessibleUrl.md
+docs/MeasureText200Response.md
+docs/MeasureText200ResponseMeta.md
+docs/MeasureText200ResponseResponseInner.md
+docs/MeasureTextRequest.md
+docs/MeasureTextRequestTextsInner.md
 docs/MetadataParam.md
 docs/MiscApi.md
 docs/OpenEditorRequest.md
@@ -252,6 +258,7 @@ pdf_generator_api_client/models/get_fonts200_response.py
 pdf_generator_api_client/models/get_form_schema200_response.py
 pdf_generator_api_client/models/get_status200_response.py
 pdf_generator_api_client/models/get_template_library200_response.py
+pdf_generator_api_client/models/get_template_library_items200_response.py
 pdf_generator_api_client/models/get_template_schema200_response.py
 pdf_generator_api_client/models/import_form_base64.py
 pdf_generator_api_client/models/import_form_request.py
@@ -300,6 +307,11 @@ pdf_generator_api_client/models/key_field_param.py
 pdf_generator_api_client/models/make_accessible_base64.py
 pdf_generator_api_client/models/make_accessible_request.py
 pdf_generator_api_client/models/make_accessible_url.py
+pdf_generator_api_client/models/measure_text200_response.py
+pdf_generator_api_client/models/measure_text200_response_meta.py
+pdf_generator_api_client/models/measure_text200_response_response_inner.py
+pdf_generator_api_client/models/measure_text_request.py
+pdf_generator_api_client/models/measure_text_request_texts_inner.py
 pdf_generator_api_client/models/metadata_param.py
 pdf_generator_api_client/models/open_editor_request.py
 pdf_generator_api_client/models/open_editor_request_data.py
@@ -418,6 +430,7 @@ test/test_get_fonts200_response.py
 test/test_get_form_schema200_response.py
 test/test_get_status200_response.py
 test/test_get_template_library200_response.py
+test/test_get_template_library_items200_response.py
 test/test_get_template_schema200_response.py
 test/test_import_form_base64.py
 test/test_import_form_request.py
@@ -466,6 +479,11 @@ test/test_key_field_param.py
 test/test_make_accessible_base64.py
 test/test_make_accessible_request.py
 test/test_make_accessible_url.py
+test/test_measure_text200_response.py
+test/test_measure_text200_response_meta.py
+test/test_measure_text200_response_response_inner.py
+test/test_measure_text_request.py
+test/test_measure_text_request_texts_inner.py
 test/test_metadata_param.py
 test/test_misc_api.py
 test/test_open_editor_request.py

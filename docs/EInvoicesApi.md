@@ -17,6 +17,9 @@ Create eInvoice
 
 This endpoint transforms a JSON payload into an XML-based e-invoice that is fully compliant with the European EN 16931 standard. The generated output can be formatted in either UBL (Universal Business Language) or CII (Cross-Industry Invoice) syntax, ensuring interoperability across B2B and B2G platforms. The JSON payload follows Peppol BIS Billing 3.0 UBL Invoice described here: https://docs.peppol.eu/poacc/billing/3.0/
 
+**Credit notes:** see [Credit notes](#tag/eInvoices). With `UBL` or `XRECHNUNG-UBL`, a credit note code produces a UBL `CreditNote`. `Factur-X-Minimum` leaves the invoice reference out.
+
+
 ### Example
 
 * Bearer (JWT) Authentication (JSONWebTokenAuth):
@@ -101,7 +104,10 @@ Name | Type | Description  | Notes
 
 Create Factur-X eInvoice
 
-This endpoint transforms a JSON payload a Factur-X e-invoice that is fully compliant with the European EN 16931 standard. The generated output is always a PDF document, embedding a structured CII (Cross-Industry Invoice) XML according to the Factur-X format into a human-readable invoice, ensuring interoperability across B2B and B2G platforms. The JSON payload follows Peppol BIS Billing 3.0 UBL Invoice described here: https://docs.peppol.eu/poacc/billing/3.0/ Preview mode (`testing: true`) is not available for Factur-X.
+This endpoint transforms a JSON payload into a Factur-X e-invoice that is fully compliant with the European EN 16931 standard. The generated output is always a PDF document, embedding a structured CII (Cross-Industry Invoice) XML according to the Factur-X format into a human-readable invoice, ensuring interoperability across B2B and B2G platforms. The JSON payload follows Peppol BIS Billing 3.0 UBL Invoice described here: https://docs.peppol.eu/poacc/billing/3.0/ Preview mode (`testing: true`) is not available for Factur-X.
+
+**Credit notes:** see [Credit notes](#tag/eInvoices). The `minimum` profile leaves the invoice reference out.
+
 
 ### Example
 
@@ -188,6 +194,9 @@ Name | Type | Description  | Notes
 Create XRechnung eInvoice
 
 This endpoint transforms a JSON payload into an XML-based XRechnung e-invoice that is fully compliant with the European EN 16931 standard. The generated output follows the XRechnung format and can be formatted in either UBL (Universal Business Language) or CII (Cross-Industry Invoice) syntax, ensuring interoperability across B2B and B2G platforms. The JSON payload follows Peppol BIS Billing 3.0 UBL Invoice described here: https://docs.peppol.eu/poacc/billing/3.0/
+
+**Credit notes:** see [Credit notes](#tag/eInvoices). Only `type: CII` produces XRechnung CII; any other type produces XRechnung UBL, which is a `CreditNote` for a credit note code. XRechnung rule BR-DE-17 recommends BT-3 codes 326, 380, 381, 384, 389, 875, 876 and 877; other codes pass validation with a warning.
+
 
 ### Example
 
